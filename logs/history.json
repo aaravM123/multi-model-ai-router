@@ -1,0 +1,26 @@
+[
+  {
+    "prompt": "What is the weather like today?",
+    "model": "openai",
+    "success": true,
+    "timestamp": "2025-07-28T10:30:00.000Z"
+  },
+  {
+    "prompt": "Explain quantum computing",
+    "model": "claude",
+    "success": true,
+    "timestamp": "2025-07-28T11:15:00.000Z"
+  },
+  {
+    "prompt": "Write a Python function",
+    "model": "llama",
+    "success": false,
+    "timestamp": "2025-07-28T12:00:00.000Z"
+  },
+  {
+    "prompt": "How to make pasta?",
+    "model": "openai",
+    "success": true,
+    "timestamp": "2025-07-28T13:45:00.000Z"
+  }
+]
